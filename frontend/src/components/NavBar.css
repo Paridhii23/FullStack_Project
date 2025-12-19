@@ -1,0 +1,53 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2f80ed;
+  padding: 15px 60px;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.newsletter {
+  display: flex;
+  gap: 5px;
+}
+
+.newsletter input {
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+.newsletter button {
+  padding: 8px 14px;
+  border-radius: 4px;
+  border: none;
+  background: white;
+  color: #2f80ed;
+  font-weight: bold;
+  cursor: pointer;
+}
+
